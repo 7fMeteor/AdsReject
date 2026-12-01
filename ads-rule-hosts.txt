@@ -1,50 +1,50 @@
 # Title: Waster Ads Hosts
 # Description: Modified hosts file for system-wide ad blocking & GitHub acceleration.
 # --------------------------------------
-# Total lines: 236355
-# Update time: 2026-11-30 15:37:35 UTC+8
+# Total lines: 236343
+# Update time: 2026-12-01 23:31:07 UTC+8
 
 # [Custom IPv4 / Localhost]
 127.0.0.1 localhost
 13.107.42.16 pipelines.actions.githubusercontent.com
+140.248.129.194 github.global.ssl.fastly.net
 140.82.112.22 api.individual.githubcopilot.com
-140.82.112.22 collector.github.com
+140.82.112.22 education.github.com
+140.82.112.26 alive.github.com
 140.82.112.26 live.github.com
-140.82.113.25 alive.github.com
-140.82.114.17 github.community
-140.82.114.21 education.github.com
-140.82.114.22 central.github.com
-146.75.45.194 github.global.ssl.fastly.net
-16.15.207.65 github-cloud.s3.amazonaws.com
-16.15.253.176 github-com.s3.amazonaws.com
-16.15.253.85 github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.182.105.18 github-production-release-asset-2e65be.s3.amazonaws.com
-185.199.108.133 avatars.githubusercontent.com
-185.199.108.133 avatars0.githubusercontent.com
-185.199.108.133 avatars1.githubusercontent.com
-185.199.108.133 avatars2.githubusercontent.com
-185.199.108.133 avatars3.githubusercontent.com
-185.199.108.133 avatars4.githubusercontent.com
-185.199.108.133 avatars5.githubusercontent.com
-185.199.108.133 camo.githubusercontent.com
-185.199.108.133 cloud.githubusercontent.com
-185.199.108.133 desktop.githubusercontent.com
-185.199.108.133 favicons.githubusercontent.com
-185.199.108.133 github.map.fastly.net
-185.199.108.133 media.githubusercontent.com
-185.199.108.133 objects.githubusercontent.com
-185.199.108.133 private-user-images.githubusercontent.com
-185.199.108.133 raw.githubusercontent.com
-185.199.108.133 user-images.githubusercontent.com
+140.82.114.18 github.community
+140.82.114.21 central.github.com
+140.82.114.21 collector.github.com
+16.15.160.17 github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.207.152 github-com.s3.amazonaws.com
+16.15.252.51 github-production-repository-file-5c1aeb.s3.amazonaws.com
 185.199.109.153 github.io
 185.199.109.153 githubstatus.com
+185.199.110.133 avatars.githubusercontent.com
+185.199.110.133 avatars0.githubusercontent.com
+185.199.110.133 avatars1.githubusercontent.com
+185.199.110.133 avatars2.githubusercontent.com
+185.199.110.133 avatars3.githubusercontent.com
+185.199.110.133 avatars4.githubusercontent.com
+185.199.110.133 avatars5.githubusercontent.com
+185.199.110.133 camo.githubusercontent.com
+185.199.110.133 cloud.githubusercontent.com
+185.199.110.133 desktop.githubusercontent.com
+185.199.110.133 favicons.githubusercontent.com
+185.199.110.133 github.map.fastly.net
+185.199.110.133 media.githubusercontent.com
+185.199.110.133 objects.githubusercontent.com
+185.199.110.133 private-user-images.githubusercontent.com
+185.199.110.133 raw.githubusercontent.com
+185.199.110.133 user-images.githubusercontent.com
 185.199.111.215 github.githubassets.com
 192.0.66.2 github.blog
+20.205.243.166 github.com
 20.205.243.168 api.github.com
-20.247.166.64 gist.github.com
-20.247.166.64 github.com
-20.6.7.16 codeload.github.com
-54.231.205.2 github-production-user-asset-6210df.s3.amazonaws.com
+20.247.166.65 codeload.github.com
+20.6.7.17 gist.github.com
+52.216.37.186 github-production-user-asset-6210df.s3.amazonaws.com
+52.217.142.26 github-cloud.s3.amazonaws.com
 
 # [Blocklist / 0.0.0.0 & ::]
 0.0.0.0 0.jump.shinyalto.pro
@@ -7472,7 +7472,6 @@
 0.0.0.0 accountsdoor.com
 0.0.0.0 accountsgraphicsincriminate.com
 0.0.0.0 accoybrava.com
-0.0.0.0 accruewell.pro
 0.0.0.0 accscdn.m.taobao.com
 0.0.0.0 accumula.actonservice.com
 0.0.0.0 accumulatecarefullysuction.com
@@ -14773,6 +14772,7 @@
 0.0.0.0 analytics.cosmonova.net
 0.0.0.0 analytics.crazygames.com
 0.0.0.0 analytics.crowdkeep.com
+0.0.0.0 analytics.csasecurityapp.com
 0.0.0.0 analytics.cyrillus.be
 0.0.0.0 analytics.cyrillus.ch
 0.0.0.0 analytics.cyrillus.com
@@ -22541,6 +22541,7 @@
 0.0.0.0 briggie.org
 0.0.0.0 bright-depression.pro
 0.0.0.0 bright-yieldenance.pro
+0.0.0.0 brightcapitgate-pro.pages.dev
 0.0.0.0 brightcloudridge.com
 0.0.0.0 brightcoremind.com
 0.0.0.0 brightdata.com
@@ -23854,6 +23855,7 @@
 0.0.0.0 caknmq.rotita.com
 0.0.0.0 cakzbbrjeagxl.online
 0.0.0.0 cal.meizu.com
+0.0.0.0 calabvent-pro.pages.dev
 0.0.0.0 calamityfortuneaudio.com
 0.0.0.0 calamitymyselfprong.com
 0.0.0.0 calamitynineteenthglide.com
@@ -24023,8 +24025,6 @@
 0.0.0.0 candlefingergrandparents.com
 0.0.0.0 candlequestionableeffeminate.com
 0.0.0.0 candlingrecords.com
-0.0.0.0 candor-dividholden.pro
-0.0.0.0 candordividholden-uk.pro
 0.0.0.0 candy.sees.com
 0.0.0.0 canekilttantrum.com
 0.0.0.0 canellecrazy.com
@@ -27558,7 +27558,6 @@
 0.0.0.0 confinementroguerecital.com
 0.0.0.0 confirm.aon.com
 0.0.0.0 confirm.ptvgroup.com
-0.0.0.0 confirmation-advanced-reserv538926.com
 0.0.0.0 confirmational.com
 0.0.0.0 confirmglobal.com
 0.0.0.0 confirmit.com
@@ -32715,7 +32714,6 @@
 0.0.0.0 deltadigs.com
 0.0.0.0 deltagrecque.com
 0.0.0.0 deltalcherup.com
-0.0.0.0 deltanzio-pro-760.com
 0.0.0.0 deltaoutline8.com
 0.0.0.0 deltraff.com
 0.0.0.0 deludersottage.com
@@ -41290,7 +41288,6 @@
 0.0.0.0 finreporter.net
 0.0.0.0 finterra-tech.pro
 0.0.0.0 finterrabe.pro
-0.0.0.0 finzy7-ad49.sbs
 0.0.0.0 finzy9-ad37.sbs
 0.0.0.0 fiorewonyhade.online
 0.0.0.0 fioronexo.pro
@@ -47919,7 +47916,6 @@
 0.0.0.0 hkyhswnkqihmtl.com
 0.0.0.0 hl.kuzu.com
 0.0.0.0 hl.quw18.com
-0.0.0.0 hl1n.pro
 0.0.0.0 hl2rcv.adobe.com
 0.0.0.0 hlagkl.vinatis.com
 0.0.0.0 hlaukhywawaqi.site
@@ -73718,7 +73714,6 @@
 0.0.0.0 oxvdjvdteyeai.online
 0.0.0.0 oxveanosyulhr.site
 0.0.0.0 oxvmctwdsernj.site
-0.0.0.0 oxvurilzsoftware-pro.pages.dev
 0.0.0.0 oxwpsqfoyaxkc.website
 0.0.0.0 oxwsfitucxc.in
 0.0.0.0 oxwsggbacrrdl.website
@@ -98466,7 +98461,6 @@
 0.0.0.0 text.mitarbeiterangebote.de
 0.0.0.0 text.rahmenvereinbarungen.de
 0.0.0.0 text6film.com
-0.0.0.0 textads.biz
 0.0.0.0 textads.madisonavenue.com
 0.0.0.0 textads.sexmoney.com
 0.0.0.0 textbookextremelycivic.com
@@ -98587,6 +98581,7 @@
 0.0.0.0 thairsqojopzz.online
 0.0.0.0 thakdsafoqczb.space
 0.0.0.0 thalesgroup-events.com
+0.0.0.0 thalvoxboost-click.pages.dev
 0.0.0.0 thanecityfc.spyn.co
 0.0.0.0 thank-you.io
 0.0.0.0 thankdilapidation.com
@@ -103299,6 +103294,7 @@
 0.0.0.0 truffle.one
 0.0.0.0 trugaze.io
 0.0.0.0 truiedqxeixlt.site
+0.0.0.0 truly1-ad63.cfd
 0.0.0.0 trulysuitedcharges.com
 0.0.0.0 trumpgorry.com
 0.0.0.0 trunblock.com
@@ -111750,7 +111746,6 @@
 0.0.0.0 www.abeacon.cn
 0.0.0.0 www.abeacon.com
 0.0.0.0 www.accidentadvicehelpline.co.uk
-0.0.0.0 www.accruewell.pro
 0.0.0.0 www.acint.net
 0.0.0.0 www.acloud.com
 0.0.0.0 www.acspaces.ero-advertising.com
@@ -112084,6 +112079,7 @@
 0.0.0.0 www.breakingless.pro
 0.0.0.0 www.bright-yieldenance.pro
 0.0.0.0 www.brightadnetwork.com
+0.0.0.0 www.brightcapitgate-pro.pages.dev
 0.0.0.0 www.brightkeepsomery.pro
 0.0.0.0 www.brightpathora.pro
 0.0.0.0 www.brightstardv.pro
@@ -112102,8 +112098,7 @@
 0.0.0.0 www.bybymey.pro
 0.0.0.0 www.c77777777.com
 0.0.0.0 www.cadvision.com
-0.0.0.0 www.candor-dividholden.pro
-0.0.0.0 www.candordividholden-uk.pro
+0.0.0.0 www.calabvent-pro.pages.dev
 0.0.0.0 www.casee.cn
 0.0.0.0 www.cash4downloads.com
 0.0.0.0 www.cata.ero-advertising.com
@@ -112160,7 +112155,6 @@
 0.0.0.0 www.codesoftchina.com
 0.0.0.0 www.coin-ad.com
 0.0.0.0 www.coinhive.com
-0.0.0.0 www.confirmation-advanced-reserv538926.com
 0.0.0.0 www.contextuads.com
 0.0.0.0 www.cooguo.com
 0.0.0.0 www.cool-downloads.com
@@ -112223,7 +112217,6 @@
 0.0.0.0 www.dctrk.datedeskads.com
 0.0.0.0 www.deft-thriftovane.pro
 0.0.0.0 www.deltacoregpt.pro
-0.0.0.0 www.deltanzio-pro-760.com
 0.0.0.0 www.deta.ero-advertising.com
 0.0.0.0 www.devout-check-pass.base44.app
 0.0.0.0 www.dewcoreaj.pro
@@ -112357,7 +112350,6 @@
 0.0.0.0 www.finetorexsystem.pro
 0.0.0.0 www.finterra-tech.pro
 0.0.0.0 www.finterrabe.pro
-0.0.0.0 www.finzy7-ad49.sbs
 0.0.0.0 www.finzy9-ad37.sbs
 0.0.0.0 www.fioronexo.pro
 0.0.0.0 www.fireads.online
@@ -112492,7 +112484,6 @@
 0.0.0.0 www.hit-counter-download.com
 0.0.0.0 www.hitslink.com
 0.0.0.0 www.hjkl888.com
-0.0.0.0 www.hl1n.pro
 0.0.0.0 www.hldwmly.com
 0.0.0.0 www.hlnreport365.pro
 0.0.0.0 www.hmnjf.com
@@ -112865,7 +112856,6 @@
 0.0.0.0 www.ouroxiatrade.pro
 0.0.0.0 www.outbrain.com
 0.0.0.0 www.overturechina.com
-0.0.0.0 www.oxvurilzsoftware-pro.pages.dev
 0.0.0.0 www.ozarixtrade5pro.com
 0.0.0.0 www.pagechoice.net
 0.0.0.0 www.pagepeel.ero-advertising.com
@@ -113176,6 +113166,7 @@
 0.0.0.0 www.tex.ero-advertising.com
 0.0.0.0 www.text-link-ads.com
 0.0.0.0 www.textlinkads.com
+0.0.0.0 www.thalvoxboost-click.pages.dev
 0.0.0.0 www.thering.cn
 0.0.0.0 www.thriftidom-uk.pro
 0.0.0.0 www.thriftivery.pro
@@ -113221,6 +113212,7 @@
 0.0.0.0 www.tripadvisor.approved-4797-vacations.online
 0.0.0.0 www.trourted.pro
 0.0.0.0 www.trueshelterju.pro
+0.0.0.0 www.truly1-ad63.cfd
 0.0.0.0 www.trusteangpt-ch.pro
 0.0.0.0 www.ttcdn.cn
 0.0.0.0 www.ttnet.yandex.com.tr
@@ -113469,6 +113461,7 @@
 0.0.0.0 www.zjjgtz.com
 0.0.0.0 www.zjsyawqj.cn
 0.0.0.0 www.zlne800.com
+0.0.0.0 www.zondagpt-click.pages.dev
 0.0.0.0 www.zopeynxv.top
 0.0.0.0 www.zoposai.pro
 0.0.0.0 www.zreder.com
@@ -117629,6 +117622,7 @@
 0.0.0.0 zombieslayer-alternate.kano.link
 0.0.0.0 zombieslayer.kano.link
 0.0.0.0 zomhfzodazcnz.space
+0.0.0.0 zondagpt-click.pages.dev
 0.0.0.0 zonealta.com
 0.0.0.0 zonedummy.com
 0.0.0.0 zonedustertractor.com
@@ -125629,7 +125623,6 @@
 :: accountsdoor.com
 :: accountsgraphicsincriminate.com
 :: accoybrava.com
-:: accruewell.pro
 :: accscdn.m.taobao.com
 :: accumula.actonservice.com
 :: accumulatecarefullysuction.com
@@ -132930,6 +132923,7 @@
 :: analytics.cosmonova.net
 :: analytics.crazygames.com
 :: analytics.crowdkeep.com
+:: analytics.csasecurityapp.com
 :: analytics.cyrillus.be
 :: analytics.cyrillus.ch
 :: analytics.cyrillus.com
@@ -140698,6 +140692,7 @@
 :: briggie.org
 :: bright-depression.pro
 :: bright-yieldenance.pro
+:: brightcapitgate-pro.pages.dev
 :: brightcloudridge.com
 :: brightcoremind.com
 :: brightdata.com
@@ -142011,6 +142006,7 @@
 :: caknmq.rotita.com
 :: cakzbbrjeagxl.online
 :: cal.meizu.com
+:: calabvent-pro.pages.dev
 :: calamityfortuneaudio.com
 :: calamitymyselfprong.com
 :: calamitynineteenthglide.com
@@ -142180,8 +142176,6 @@
 :: candlefingergrandparents.com
 :: candlequestionableeffeminate.com
 :: candlingrecords.com
-:: candor-dividholden.pro
-:: candordividholden-uk.pro
 :: candy.sees.com
 :: canekilttantrum.com
 :: canellecrazy.com
@@ -145715,7 +145709,6 @@
 :: confinementroguerecital.com
 :: confirm.aon.com
 :: confirm.ptvgroup.com
-:: confirmation-advanced-reserv538926.com
 :: confirmational.com
 :: confirmglobal.com
 :: confirmit.com
@@ -150872,7 +150865,6 @@
 :: deltadigs.com
 :: deltagrecque.com
 :: deltalcherup.com
-:: deltanzio-pro-760.com
 :: deltaoutline8.com
 :: deltraff.com
 :: deludersottage.com
@@ -159447,7 +159439,6 @@
 :: finreporter.net
 :: finterra-tech.pro
 :: finterrabe.pro
-:: finzy7-ad49.sbs
 :: finzy9-ad37.sbs
 :: fiorewonyhade.online
 :: fioronexo.pro
@@ -166076,7 +166067,6 @@
 :: hkyhswnkqihmtl.com
 :: hl.kuzu.com
 :: hl.quw18.com
-:: hl1n.pro
 :: hl2rcv.adobe.com
 :: hlagkl.vinatis.com
 :: hlaukhywawaqi.site
@@ -191875,7 +191865,6 @@
 :: oxvdjvdteyeai.online
 :: oxveanosyulhr.site
 :: oxvmctwdsernj.site
-:: oxvurilzsoftware-pro.pages.dev
 :: oxwpsqfoyaxkc.website
 :: oxwsfitucxc.in
 :: oxwsggbacrrdl.website
@@ -216623,7 +216612,6 @@
 :: text.mitarbeiterangebote.de
 :: text.rahmenvereinbarungen.de
 :: text6film.com
-:: textads.biz
 :: textads.madisonavenue.com
 :: textads.sexmoney.com
 :: textbookextremelycivic.com
@@ -216744,6 +216732,7 @@
 :: thairsqojopzz.online
 :: thakdsafoqczb.space
 :: thalesgroup-events.com
+:: thalvoxboost-click.pages.dev
 :: thanecityfc.spyn.co
 :: thank-you.io
 :: thankdilapidation.com
@@ -221456,6 +221445,7 @@
 :: truffle.one
 :: trugaze.io
 :: truiedqxeixlt.site
+:: truly1-ad63.cfd
 :: trulysuitedcharges.com
 :: trumpgorry.com
 :: trunblock.com
@@ -229907,7 +229897,6 @@
 :: www.abeacon.cn
 :: www.abeacon.com
 :: www.accidentadvicehelpline.co.uk
-:: www.accruewell.pro
 :: www.acint.net
 :: www.acloud.com
 :: www.acspaces.ero-advertising.com
@@ -230241,6 +230230,7 @@
 :: www.breakingless.pro
 :: www.bright-yieldenance.pro
 :: www.brightadnetwork.com
+:: www.brightcapitgate-pro.pages.dev
 :: www.brightkeepsomery.pro
 :: www.brightpathora.pro
 :: www.brightstardv.pro
@@ -230259,8 +230249,7 @@
 :: www.bybymey.pro
 :: www.c77777777.com
 :: www.cadvision.com
-:: www.candor-dividholden.pro
-:: www.candordividholden-uk.pro
+:: www.calabvent-pro.pages.dev
 :: www.casee.cn
 :: www.cash4downloads.com
 :: www.cata.ero-advertising.com
@@ -230317,7 +230306,6 @@
 :: www.codesoftchina.com
 :: www.coin-ad.com
 :: www.coinhive.com
-:: www.confirmation-advanced-reserv538926.com
 :: www.contextuads.com
 :: www.cooguo.com
 :: www.cool-downloads.com
@@ -230380,7 +230368,6 @@
 :: www.dctrk.datedeskads.com
 :: www.deft-thriftovane.pro
 :: www.deltacoregpt.pro
-:: www.deltanzio-pro-760.com
 :: www.deta.ero-advertising.com
 :: www.devout-check-pass.base44.app
 :: www.dewcoreaj.pro
@@ -230514,7 +230501,6 @@
 :: www.finetorexsystem.pro
 :: www.finterra-tech.pro
 :: www.finterrabe.pro
-:: www.finzy7-ad49.sbs
 :: www.finzy9-ad37.sbs
 :: www.fioronexo.pro
 :: www.fireads.online
@@ -230649,7 +230635,6 @@
 :: www.hit-counter-download.com
 :: www.hitslink.com
 :: www.hjkl888.com
-:: www.hl1n.pro
 :: www.hldwmly.com
 :: www.hlnreport365.pro
 :: www.hmnjf.com
@@ -231022,7 +231007,6 @@
 :: www.ouroxiatrade.pro
 :: www.outbrain.com
 :: www.overturechina.com
-:: www.oxvurilzsoftware-pro.pages.dev
 :: www.ozarixtrade5pro.com
 :: www.pagechoice.net
 :: www.pagepeel.ero-advertising.com
@@ -231333,6 +231317,7 @@
 :: www.tex.ero-advertising.com
 :: www.text-link-ads.com
 :: www.textlinkads.com
+:: www.thalvoxboost-click.pages.dev
 :: www.thering.cn
 :: www.thriftidom-uk.pro
 :: www.thriftivery.pro
@@ -231378,6 +231363,7 @@
 :: www.tripadvisor.approved-4797-vacations.online
 :: www.trourted.pro
 :: www.trueshelterju.pro
+:: www.truly1-ad63.cfd
 :: www.trusteangpt-ch.pro
 :: www.ttcdn.cn
 :: www.ttnet.yandex.com.tr
@@ -231626,6 +231612,7 @@
 :: www.zjjgtz.com
 :: www.zjsyawqj.cn
 :: www.zlne800.com
+:: www.zondagpt-click.pages.dev
 :: www.zopeynxv.top
 :: www.zoposai.pro
 :: www.zreder.com
@@ -235786,6 +235773,7 @@
 :: zombieslayer-alternate.kano.link
 :: zombieslayer.kano.link
 :: zomhfzodazcnz.space
+:: zondagpt-click.pages.dev
 :: zonealta.com
 :: zonedummy.com
 :: zonedustertractor.com
