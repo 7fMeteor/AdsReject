@@ -1,50 +1,50 @@
 # Title: Waster Ads Hosts
 # Description: Modified hosts file for system-wide ad blocking & GitHub acceleration.
 # --------------------------------------
-# Total lines: 236383
-# Update time: 2026-12-03 05:06:53 UTC+8
+# Total lines: 236473
+# Update time: 2026-12-04 08:44:42 UTC+8
 
 # [Custom IPv4 / Localhost]
 127.0.0.1 localhost
 13.107.42.16 pipelines.actions.githubusercontent.com
 140.248.129.194 github.global.ssl.fastly.net
-140.82.112.18 github.community
-140.82.112.22 central.github.com
-140.82.113.26 live.github.com
+140.82.112.17 github.community
+140.82.113.21 central.github.com
+140.82.113.21 collector.github.com
+140.82.113.21 education.github.com
+140.82.113.25 alive.github.com
 140.82.114.21 api.individual.githubcopilot.com
-140.82.114.22 collector.github.com
-140.82.114.22 education.github.com
-140.82.114.25 alive.github.com
-16.15.157.27 github-cloud.s3.amazonaws.com
-16.15.161.80 github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.214.107 github-com.s3.amazonaws.com
-16.15.245.202 github-production-repository-file-5c1aeb.s3.amazonaws.com
-185.199.109.215 github.githubassets.com
+140.82.114.25 live.github.com
+16.15.171.55 github-cloud.s3.amazonaws.com
+16.15.183.33 github-production-user-asset-6210df.s3.amazonaws.com
+16.15.228.76 github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.230.204 github-production-release-asset-2e65be.s3.amazonaws.com
+185.199.108.153 github.io
+185.199.108.153 githubstatus.com
+185.199.109.133 avatars.githubusercontent.com
+185.199.109.133 avatars0.githubusercontent.com
+185.199.109.133 avatars1.githubusercontent.com
+185.199.109.133 avatars2.githubusercontent.com
+185.199.109.133 avatars3.githubusercontent.com
+185.199.109.133 avatars4.githubusercontent.com
+185.199.109.133 avatars5.githubusercontent.com
+185.199.109.133 camo.githubusercontent.com
+185.199.109.133 cloud.githubusercontent.com
+185.199.109.133 desktop.githubusercontent.com
+185.199.109.133 favicons.githubusercontent.com
+185.199.109.133 github.map.fastly.net
+185.199.109.133 media.githubusercontent.com
+185.199.109.133 objects.githubusercontent.com
+185.199.109.133 private-user-images.githubusercontent.com
+185.199.109.133 raw.githubusercontent.com
+185.199.109.133 user-images.githubusercontent.com
 185.199.110.105 github.blog
-185.199.110.133 avatars.githubusercontent.com
-185.199.110.133 avatars0.githubusercontent.com
-185.199.110.133 avatars1.githubusercontent.com
-185.199.110.133 avatars2.githubusercontent.com
-185.199.110.133 avatars3.githubusercontent.com
-185.199.110.133 avatars4.githubusercontent.com
-185.199.110.133 avatars5.githubusercontent.com
-185.199.110.133 camo.githubusercontent.com
-185.199.110.133 cloud.githubusercontent.com
-185.199.110.133 desktop.githubusercontent.com
-185.199.110.133 favicons.githubusercontent.com
-185.199.110.133 github.map.fastly.net
-185.199.110.133 media.githubusercontent.com
-185.199.110.133 objects.githubusercontent.com
-185.199.110.133 private-user-images.githubusercontent.com
-185.199.110.133 raw.githubusercontent.com
-185.199.110.133 user-images.githubusercontent.com
-185.199.110.153 github.io
-185.199.110.153 githubstatus.com
+185.199.110.215 github.githubassets.com
+20.205.243.165 codeload.github.com
 20.205.243.168 api.github.com
-20.247.166.64 github.com
-20.6.7.16 codeload.github.com
-52.217.200.74 github-production-user-asset-6210df.s3.amazonaws.com
-57.155.223.240 gist.github.com
+20.6.7.17 gist.github.com
+52.217.192.234 github-com.s3.amazonaws.com
+57.155.223.240 github.com
 
 # [Blocklist / 0.0.0.0 & ::]
 0.0.0.0 0.jump.shinyalto.pro
@@ -2510,7 +2510,6 @@
 0.0.0.0 8t2.di91ba.cn
 0.0.0.0 8tjomzqlw.com
 0.0.0.0 8ue4rp6yxyis.www.tapmyback.com
-0.0.0.0 8uf0hn.prosocialadvisor.com
 0.0.0.0 8v1.cn
 0.0.0.0 8vwp464b.xyz
 0.0.0.0 8vwxqg.tapin.gg
@@ -12812,6 +12811,8 @@
 0.0.0.0 advtek.actonservice.com
 0.0.0.0 advtise.net
 0.0.0.0 advtrack.yicha.jp
+0.0.0.0 advtsrf.bond
+0.0.0.0 advtsrz.bond
 0.0.0.0 advwebtracking-cloud.advantech.com
 0.0.0.0 advwebtracking.advantech.com
 0.0.0.0 advzilla.com
@@ -15792,7 +15793,6 @@
 0.0.0.0 apdcpfgctvewj.space
 0.0.0.0 ape-tagit.timeinc.net
 0.0.0.0 ape78cn2.com
-0.0.0.0 apeadvisor.com
 0.0.0.0 apeagle.io
 0.0.0.0 apelikecudbear.com
 0.0.0.0 apenterprise.io
@@ -18717,7 +18717,7 @@
 0.0.0.0 auqiggoxbmdpa.online
 0.0.0.0 auqot.com
 0.0.0.0 auqqdlrzvzelx.site
-0.0.0.0 auredane-uk.pro
+0.0.0.0 aurea-ia.pro
 0.0.0.0 aurelianlending.actonservice.com
 0.0.0.0 aureliatmeses.com
 0.0.0.0 aureolahookies.com
@@ -18858,6 +18858,7 @@
 0.0.0.0 avencio.de
 0.0.0.0 avenseo.com
 0.0.0.0 avenuenineteenthendorsement.com
+0.0.0.0 avera-ai.pro
 0.0.0.0 average-movie.com
 0.0.0.0 average-statement.com
 0.0.0.0 averageactivity.com
@@ -23786,6 +23787,7 @@
 0.0.0.0 cachuadirked.top
 0.0.0.0 cacklegrievingtank.com
 0.0.0.0 caclick.baidu.com
+0.0.0.0 cacophonyrun.pro
 0.0.0.0 cactoidsuff.com
 0.0.0.0 cactus.jd.com
 0.0.0.0 cactus.joybuy.com
@@ -24067,6 +24069,7 @@
 0.0.0.0 capitaampalea.com
 0.0.0.0 capitalhospitals.org
 0.0.0.0 capitalopera.com
+0.0.0.0 capithavengpt-gb.pro
 0.0.0.0 capkkfuiticpo.space
 0.0.0.0 caplights.com
 0.0.0.0 caplvexdhgvbz.website
@@ -34462,6 +34465,7 @@
 0.0.0.0 dolpxahogqsqk.space
 0.0.0.0 dolrfm.fotoregistro.com.br
 0.0.0.0 dolu-yatirimotiv.pro
+0.0.0.0 doluyatirimotiv-tr.pro
 0.0.0.0 dolwryqlvkkql.site
 0.0.0.0 domain.aishengji.com
 0.0.0.0 domainadvertising.com
@@ -34726,6 +34730,7 @@
 0.0.0.0 downloaddecidedly.com
 0.0.0.0 downloads.advancedtech.com
 0.0.0.0 downloads.coface.com
+0.0.0.0 downloads.fmcgtp.com
 0.0.0.0 downloads.larivieracasino.com
 0.0.0.0 downloads.mcgladrey.com
 0.0.0.0 downloads.mytvandmovies.com
@@ -35794,7 +35799,6 @@
 0.0.0.0 dwebwj8qthne8.cloudfront.net
 0.0.0.0 dwene4pgj0r33.cloudfront.net
 0.0.0.0 dwetwdstom1020.com
-0.0.0.0 dwf71n.angeltoursandadventure.com
 0.0.0.0 dwfbs38k9z6bu.cloudfront.net
 0.0.0.0 dwfdxnwjakfjm.space
 0.0.0.0 dwfzwkkyjfzdi.online
@@ -37831,6 +37835,7 @@
 0.0.0.0 elmundeq.pro
 0.0.0.0 elmundery.pro
 0.0.0.0 elmundod.pro
+0.0.0.0 elmundodr.pro
 0.0.0.0 elmundois.pro
 0.0.0.0 elntlrutxdavp.online
 0.0.0.0 elogiado.info
@@ -41298,7 +41303,6 @@
 0.0.0.0 finreporter.net
 0.0.0.0 finterra-tech.pro
 0.0.0.0 finterrabe.pro
-0.0.0.0 finzy9-ad37.sbs
 0.0.0.0 fiorewonyhade.online
 0.0.0.0 fioronexo.pro
 0.0.0.0 fiowtf.hyggee.com
@@ -42472,6 +42476,7 @@
 0.0.0.0 freliviisfiei.site
 0.0.0.0 fremtencycl.com
 0.0.0.0 frenchgerleman.actonservice.com
+0.0.0.0 freneluxiris.pro
 0.0.0.0 frequentday.com
 0.0.0.0 frequentflesh.com
 0.0.0.0 frequentjam.com
@@ -42800,6 +42805,7 @@
 0.0.0.0 fungidcolder.com
 0.0.0.0 funkpit.com
 0.0.0.0 funnedravage.com
+0.0.0.0 funnel-hr.pro
 0.0.0.0 funnelbox.actonservice.com
 0.0.0.0 funneld.com
 0.0.0.0 funnelserv.systems
@@ -43709,6 +43715,7 @@
 0.0.0.0 geckomaple.com
 0.0.0.0 geckxmcccnhbc.space
 0.0.0.0 gedawang.com
+0.0.0.0 gederalgovernment-ng.pro
 0.0.0.0 gedozw.autoscout24.cz
 0.0.0.0 gedsupaisle.com
 0.0.0.0 geecradv.com
@@ -44080,6 +44087,7 @@
 0.0.0.0 getfluxfile.com
 0.0.0.0 getfreebl.com
 0.0.0.0 getglue.com
+0.0.0.0 getguide.pro
 0.0.0.0 getinfo.fullsail.edu
 0.0.0.0 getinsights.io
 0.0.0.0 getiton.com
@@ -47132,7 +47140,6 @@
 0.0.0.0 headquartersfallclassify.com
 0.0.0.0 heads-ak.spotify.com.edgesuite.net
 0.0.0.0 heads-fa.spotify.com
-0.0.0.0 headshopcandles.com
 0.0.0.0 headydegree.com
 0.0.0.0 heafquinze.click
 0.0.0.0 healflowers.com
@@ -47643,6 +47650,7 @@
 0.0.0.0 hinnersenones.click
 0.0.0.0 hinovpcxfqpic.site
 0.0.0.0 hintbreakfastrather.com
+0.0.0.0 hintyd.pro
 0.0.0.0 hinwwezapkyiu.website
 0.0.0.0 hiobplukootgn.site
 0.0.0.0 hioqbb99.biqugeso.com
@@ -53080,7 +53088,6 @@
 0.0.0.0 its-dori.tumblr.com
 0.0.0.0 its.fugetech.com
 0.0.0.0 its1zeqni.com
-0.0.0.0 itsamatcha.pro
 0.0.0.0 itsdata.map.baidu.com
 0.0.0.0 itsdonelist.com
 0.0.0.0 itseagleswig.com
@@ -53494,6 +53501,7 @@
 0.0.0.0 jampredestination.com
 0.0.0.0 jamsalon.com
 0.0.0.0 jan19.zhiyueit.com
+0.0.0.0 janacapital-pro.pages.dev
 0.0.0.0 janapi.jd.com
 0.0.0.0 janglecondemn.com
 0.0.0.0 jangmglkchtgl.website
@@ -56396,6 +56404,7 @@
 0.0.0.0 koeisagsqpwci.site
 0.0.0.0 kofeprlolftwb.online
 0.0.0.0 koffatrenne.com
+0.0.0.0 kofinance.pro
 0.0.0.0 kofopib.com
 0.0.0.0 kohadfzjolyfy.website
 0.0.0.0 kohlermetrics.kohler.com
@@ -57366,6 +57375,7 @@
 0.0.0.0 latam.adspecs.yahoo.com
 0.0.0.0 latam.thomsonreuters.com
 0.0.0.0 late-anxiety.com
+0.0.0.0 late-bread-b355.justinethad34686g-8ce.workers.dev
 0.0.0.0 late6year.com
 0.0.0.0 late8chew.com
 0.0.0.0 latelyninetyfeelings.com
@@ -57776,6 +57786,7 @@
 0.0.0.0 lectormanga1.com
 0.0.0.0 lectormangaas.com
 0.0.0.0 lectureolympics.com
+0.0.0.0 ledger-update.gewingroup.com
 0.0.0.0 ledgeviewpartners.actonservice.com
 0.0.0.0 ledgierbossier.shop
 0.0.0.0 ledhenone.com
@@ -60650,7 +60661,6 @@
 0.0.0.0 lv.myapks.com
 0.0.0.0 lv3f2bqnb.com
 0.0.0.0 lv6od3a4sz12.www.logology.co
-0.0.0.0 lvay56.prosocialadvisor.com
 0.0.0.0 lvbelptfwsiow.space
 0.0.0.0 lvbkoaefbcsab.site
 0.0.0.0 lvbviraopkjr.com
@@ -64956,6 +64966,7 @@
 0.0.0.0 mergedlava.com
 0.0.0.0 mergusgifts.com
 0.0.0.0 meridwelladvisors.store
+0.0.0.0 meritexia.pro
 0.0.0.0 meritvainlydarn.com
 0.0.0.0 meritvolleyballturban.com
 0.0.0.0 mermaidconclusionwaited.com
@@ -69672,8 +69683,6 @@
 0.0.0.0 newkey.co.kr
 0.0.0.0 newlinsfuegian.com
 0.0.0.0 newlog.reader.qq.com
-0.0.0.0 newly3-ad78.cfd
-0.0.0.0 newly5-ad20.cfd
 0.0.0.0 newmayads.com
 0.0.0.0 newmytrp.com
 0.0.0.0 newnewton.pw
@@ -70095,6 +70104,7 @@
 0.0.0.0 nim.qiyukf.com
 0.0.0.0 nimblebird.co
 0.0.0.0 nimblecontest.com
+0.0.0.0 nimblegainwardory.pro
 0.0.0.0 nimbleplot.com
 0.0.0.0 nimbleswan.io
 0.0.0.0 nimbuswatersystem.com
@@ -70692,6 +70702,7 @@
 0.0.0.0 npdysftocspic.online
 0.0.0.0 npfbhhacnbios.space
 0.0.0.0 npfnnmbcuotel.website
+0.0.0.0 npfv.pro
 0.0.0.0 npfxfpejvarjn.online
 0.0.0.0 nphpfgdf.com
 0.0.0.0 nphxtgyzxotgf.online
@@ -71662,7 +71673,6 @@
 0.0.0.0 odgmxwepbbfwe.online
 0.0.0.0 odgsaxlabmvgi.online
 0.0.0.0 odhbhwvmpwhht.site
-0.0.0.0 odhqa7.prosocialadvisor.com
 0.0.0.0 odhxzvbnoliix.website
 0.0.0.0 odipgsswzzzju.online
 0.0.0.0 odj3j8dsff.com
@@ -75568,6 +75578,7 @@
 0.0.0.0 phczfkaoemyuv.site
 0.0.0.0 phczhg.johnjohndenim.com.br
 0.0.0.0 phdinc.actonservice.com
+0.0.0.0 pheira-voltreksc.pro
 0.0.0.0 phelchvbvogco.site
 0.0.0.0 phenylloxia.com
 0.0.0.0 pheoxwmkipkrk.site
@@ -76640,7 +76651,6 @@
 0.0.0.0 pm.sdaiv.com
 0.0.0.0 pm0.net
 0.0.0.0 pm14.com
-0.0.0.0 pm8j0g.prosocialadvisor.com
 0.0.0.0 pmakzeshoa.in
 0.0.0.0 pmaorlewugcup.online
 0.0.0.0 pmazpg.legalzoom.com
@@ -76703,6 +76713,7 @@
 0.0.0.0 pnekru6pxrum-a.akamaihd.net
 0.0.0.0 pneumahameil.com
 0.0.0.0 pnezhyeoxtvjg.site
+0.0.0.0 pnff.pro
 0.0.0.0 png.lu.sogoucdn.com
 0.0.0.0 pnhesw.jtb.co.jp
 0.0.0.0 pnimumhijt.com
@@ -76828,6 +76839,7 @@
 0.0.0.0 policy.video.iqiyi.com
 0.0.0.0 policy.video.ptqy.gitv.tv
 0.0.0.0 polis.openapp.link
+0.0.0.0 polished-field-74f1.katrinewade555kpr3.workers.dev
 0.0.0.0 polished-hook.com
 0.0.0.0 polishedcrescent.com
 0.0.0.0 polishedfolly.com
@@ -77723,6 +77735,7 @@
 0.0.0.0 profitablepersonsbushes.com
 0.0.0.0 profitableratecpmnetwork.com
 0.0.0.0 profitabletrustednetwork.com
+0.0.0.0 profitevo-fundlex.pro
 0.0.0.0 profitexaluxeris.pro
 0.0.0.0 profitmetrics.io
 0.0.0.0 profitrumour.com
@@ -77877,7 +77890,6 @@
 0.0.0.0 prosecutorremarkablegodforsaken.com
 0.0.0.0 proselyaltars.com
 0.0.0.0 proshypotheticallyfarther.com
-0.0.0.0 prosocialadvisor.com
 0.0.0.0 prospecteye.com
 0.0.0.0 prospectfrigilityfrigility.com
 0.0.0.0 prospectprecarious.com
@@ -79819,6 +79831,7 @@
 0.0.0.0 quanta.la
 0.0.0.0 quantcast.mgr.consensu.org
 0.0.0.0 quantcount.com
+0.0.0.0 quanteliniv.pro
 0.0.0.0 quantexbelgica.pro
 0.0.0.0 quantexfinrevo.pro
 0.0.0.0 quantioxeo.pro
@@ -80377,6 +80390,7 @@
 0.0.0.0 ragwortgunster.shop
 0.0.0.0 ragxtlbtbehwc.website
 0.0.0.0 rahikhjwtcyivf.com
+0.0.0.0 rahinlesime.pro
 0.0.0.0 rahrcumhbyxrm.space
 0.0.0.0 raibblzfnoctm.space
 0.0.0.0 raidmedics.com
@@ -81820,6 +81834,7 @@
 0.0.0.0 rettornrhema.com
 0.0.0.0 rettypholos.com
 0.0.0.0 return.adsame.com
+0.0.0.0 returnavity-app.pro
 0.0.0.0 returnpath.net
 0.0.0.0 retypesbahoe.com
 0.0.0.0 reumhtksdekiz.online
@@ -82535,12 +82550,14 @@
 0.0.0.0 romancefever.com
 0.0.0.0 romanceswoman-romance.com
 0.0.0.0 romancetastic.com
+0.0.0.0 romanexgpt-click.pages.dev
 0.0.0.0 romanjillstrung.com
 0.0.0.0 romantic-lab-care-pro.base44.app
 0.0.0.0 romantiidate.com
 0.0.0.0 romeccs.microsoft.com
 0.0.0.0 romemedieval.com
 0.0.0.0 romeopirlanta.com
+0.0.0.0 romezio.pro
 0.0.0.0 romotur.actonservice.com
 0.0.0.0 romperspardesi.com
 0.0.0.0 romwdc1mv.com
@@ -84704,6 +84721,8 @@
 0.0.0.0 sanme2.lanzoux.com
 0.0.0.0 sanme2.taisantech.com
 0.0.0.0 sanmet.originenergy.com.au
+0.0.0.0 sanniolanterna.pro
+0.0.0.0 sanniovedetta.pro
 0.0.0.0 sanokpfwhwgpd.online
 0.0.0.0 sansyettusk.com
 0.0.0.0 sanya1.com
@@ -92470,6 +92489,7 @@
 0.0.0.0 spot-01.trackingpro.pro
 0.0.0.0 spot.spsfactory.com
 0.0.0.0 spotforlee.com
+0.0.0.0 spotify.easybark-update.online
 0.0.0.0 spotlersearchanalytics.com
 0.0.0.0 spotlessbreakfast.com
 0.0.0.0 spotlessstamp.com
@@ -96165,6 +96185,7 @@
 0.0.0.0 sweetstudents.com
 0.0.0.0 swellstocking.com
 0.0.0.0 swelteringcatch.com
+0.0.0.0 swemgiadsnai.top
 0.0.0.0 swervemonkey.com
 0.0.0.0 swesomepop.com
 0.0.0.0 swetrix.com
@@ -99668,6 +99689,7 @@
 0.0.0.0 tokenads.com
 0.0.0.0 tokensguggled.com
 0.0.0.0 tokentact-2.pro
+0.0.0.0 tokumitoushikamu-click.pages.dev
 0.0.0.0 tokyomansion.online
 0.0.0.0 tokyowatch.cc
 0.0.0.0 tolerancewarily.com
@@ -105067,6 +105089,7 @@
 0.0.0.0 union178.com
 0.0.0.0 union2.50bang.org
 0.0.0.0 union55.com
+0.0.0.0 unionai.pro
 0.0.0.0 unionbig.com
 0.0.0.0 unioncom.cc
 0.0.0.0 unioncpm.com
@@ -107079,6 +107102,7 @@
 0.0.0.0 velkflirgbkvu.space
 0.0.0.0 vellonaje.pro
 0.0.0.0 velmorino-it.pro
+0.0.0.0 velmorino.pro
 0.0.0.0 velocecdn.com
 0.0.0.0 velocitycdn.com
 0.0.0.0 velocitypartners.actonservice.com
@@ -107435,6 +107459,7 @@
 0.0.0.0 videocdnmetrika.com
 0.0.0.0 videoevents.outbrain.com
 0.0.0.0 videojj.com
+0.0.0.0 videoleadsmachine.com
 0.0.0.0 videoo.tv
 0.0.0.0 videoplayer2.xyz
 0.0.0.0 videoplayerhub.com
@@ -111759,7 +111784,6 @@
 0.0.0.0 www.88cncc.com
 0.0.0.0 www.88nu.info
 0.0.0.0 www.8jzw.com
-0.0.0.0 www.8uf0hn.prosocialadvisor.com
 0.0.0.0 www.910weixin.com
 0.0.0.0 www.91756.cn
 0.0.0.0 www.91veg.com
@@ -111940,6 +111964,8 @@
 0.0.0.0 www.advertyz.com
 0.0.0.0 www.advexo-sk.com
 0.0.0.0 www.adview.cn
+0.0.0.0 www.advtsrf.bond
+0.0.0.0 www.advtsrz.bond
 0.0.0.0 www.adw.ero-advertising.com
 0.0.0.0 www.adwo.com
 0.0.0.0 www.adwpaces.ero-advertising.com
@@ -111983,7 +112009,6 @@
 0.0.0.0 www.anyangruisi.com
 0.0.0.0 www.aodongjiaosu.com
 0.0.0.0 www.aombjl099.com
-0.0.0.0 www.apeadvisor.com
 0.0.0.0 www.api.axiatraders.com
 0.0.0.0 www.api.taboola.com
 0.0.0.0 www.apoyosocial.pro
@@ -112011,7 +112036,7 @@
 0.0.0.0 www.atdmt.com
 0.0.0.0 www.atendyrgrovic.pro
 0.0.0.0 www.atlassiancapital-ai.pro
-0.0.0.0 www.auredane-uk.pro
+0.0.0.0 www.aurea-ia.pro
 0.0.0.0 www.aurixa.pro
 0.0.0.0 www.auronix-tech.pro
 0.0.0.0 www.auroracapital.pro
@@ -112024,6 +112049,7 @@
 0.0.0.0 www.avast-downloads.com
 0.0.0.0 www.avelixio-pro.pages.dev
 0.0.0.0 www.avelixio.pro
+0.0.0.0 www.avera-ai.pro
 0.0.0.0 www.averatomatm.pro
 0.0.0.0 www.avnads.com
 0.0.0.0 www.avoadsservices.com
@@ -112133,8 +112159,10 @@
 0.0.0.0 www.buylike.pro
 0.0.0.0 www.bybymey.pro
 0.0.0.0 www.c77777777.com
+0.0.0.0 www.cacophonyrun.pro
 0.0.0.0 www.cadvision.com
 0.0.0.0 www.calabvent-pro.pages.dev
+0.0.0.0 www.capithavengpt-gb.pro
 0.0.0.0 www.casee.cn
 0.0.0.0 www.cash4downloads.com
 0.0.0.0 www.cata.ero-advertising.com
@@ -112271,6 +112299,7 @@
 0.0.0.0 www.dobreprogramy.pro
 0.0.0.0 www.dolanadserver.com
 0.0.0.0 www.dolu-yatirimotiv.pro
+0.0.0.0 www.doluyatirimotiv-tr.pro
 0.0.0.0 www.dongmansoft.com
 0.0.0.0 www.dorenzapelaria.pro
 0.0.0.0 www.dorquenal.pro
@@ -112285,6 +112314,7 @@
 0.0.0.0 www.download.televisionfanatic.com
 0.0.0.0 www.download.weatherblink.com
 0.0.0.0 www.downloads-whatsapp.com
+0.0.0.0 www.downloads.fmcgtp.com
 0.0.0.0 www.dqsft.com
 0.0.0.0 www.dratio.com
 0.0.0.0 www.dropped-click.com
@@ -112297,7 +112327,6 @@
 0.0.0.0 www.duote.com
 0.0.0.0 www.dutils.com
 0.0.0.0 www.dvkbfj.cn
-0.0.0.0 www.dwf71n.angeltoursandadventure.com
 0.0.0.0 www.dynamicedge-ai-pro.com
 0.0.0.0 www.e-hpaces.ero-advertising.com
 0.0.0.0 www.e-traffic.com
@@ -112323,6 +112352,7 @@
 0.0.0.0 www.elmundeq.pro
 0.0.0.0 www.elmundery.pro
 0.0.0.0 www.elmundod.pro
+0.0.0.0 www.elmundodr.pro
 0.0.0.0 www.elmundois.pro
 0.0.0.0 www.eltrafiko.com
 0.0.0.0 www.emar.com.cn
@@ -112386,7 +112416,6 @@
 0.0.0.0 www.finetorexsystem.pro
 0.0.0.0 www.finterra-tech.pro
 0.0.0.0 www.finterrabe.pro
-0.0.0.0 www.finzy9-ad37.sbs
 0.0.0.0 www.fioronexo.pro
 0.0.0.0 www.fireads.online
 0.0.0.0 www.firstclick.pro
@@ -112416,10 +112445,12 @@
 0.0.0.0 www.frameedex-opt.pro
 0.0.0.0 www.framelasix-pro.com
 0.0.0.0 www.freedrive.cn
+0.0.0.0 www.freneluxiris.pro
 0.0.0.0 www.fresdwindowa.pro
 0.0.0.0 www.frugacella.pro
 0.0.0.0 www.fu68.com
 0.0.0.0 www.fuerovalia-es.pro
+0.0.0.0 www.funnel-hr.pro
 0.0.0.0 www.funshion.net.cn
 0.0.0.0 www.furgoneta.pro
 0.0.0.0 www.fwqekk.top
@@ -112436,11 +112467,13 @@
 0.0.0.0 www.ge.cn
 0.0.0.0 www.geakr.com
 0.0.0.0 www.geatmap.com
+0.0.0.0 www.gederalgovernment-ng.pro
 0.0.0.0 www.geindex.com
 0.0.0.0 www.geiyujieda.com
 0.0.0.0 www.geldronai-system.pro
 0.0.0.0 www.gentags.com
 0.0.0.0 www.gentleshadeox.pro
+0.0.0.0 www.getguide.pro
 0.0.0.0 www.getmyads24.com
 0.0.0.0 www.getriksleadsnow.com
 0.0.0.0 www.gggwwwe.com
@@ -112505,7 +112538,6 @@
 0.0.0.0 www.hblinwei.com
 0.0.0.0 www.hdhkwl.com
 0.0.0.0 www.hdyzx.cn
-0.0.0.0 www.headshopcandles.com
 0.0.0.0 www.health-partner.net
 0.0.0.0 www.heladsbno.com
 0.0.0.0 www.helmvoradvisors.store
@@ -112517,6 +112549,7 @@
 0.0.0.0 www.higame123.com
 0.0.0.0 www.hightrafficads.com
 0.0.0.0 www.himandy.com
+0.0.0.0 www.hintyd.pro
 0.0.0.0 www.hit-counter-download.com
 0.0.0.0 www.hitslink.com
 0.0.0.0 www.hjkl888.com
@@ -112586,12 +112619,12 @@
 0.0.0.0 www.ishop789.com
 0.0.0.0 www.isitone.com
 0.0.0.0 www.itawnybrokej.pro
-0.0.0.0 www.itsamatcha.pro
 0.0.0.0 www.itunesdownloadstore.com
 0.0.0.0 www.izerylatarnia.pro
 0.0.0.0 www.j00g8h.engage-riksleads.com
 0.0.0.0 www.jaduremio.pro
 0.0.0.0 www.jagcn.com
+0.0.0.0 www.janacapital-pro.pages.dev
 0.0.0.0 www.japps.cn
 0.0.0.0 www.jasnaskala.pro
 0.0.0.0 www.jasnybrzeg.pro
@@ -112661,6 +112694,7 @@
 0.0.0.0 www.kletlib.pro
 0.0.0.0 www.knacads.com
 0.0.0.0 www.kngcjx.com
+0.0.0.0 www.kofinance.pro
 0.0.0.0 www.kratuxil-tech.pro
 0.0.0.0 www.kudifish.com
 0.0.0.0 www.kuguopush.com
@@ -112689,11 +112723,13 @@
 0.0.0.0 www.larepubblicais.pro
 0.0.0.0 www.larepubblicery.pro
 0.0.0.0 www.larepubblicum.pro
+0.0.0.0 www.late-bread-b355.justinethad34686g-8ce.workers.dev
 0.0.0.0 www.lavandbitsammet.pro
 0.0.0.0 www.layers.ero-advertising.com
 0.0.0.0 www.ldlwdsx.com
 0.0.0.0 www.leadspring.cyou
 0.0.0.0 www.leadvision.digital
+0.0.0.0 www.ledger-update.gewingroup.com
 0.0.0.0 www.lendarance.pro
 0.0.0.0 www.lesoirmagy.pro
 0.0.0.0 www.lesoirwarldyq.pro
@@ -112722,7 +112758,6 @@
 0.0.0.0 www.luminaryvalorix-pro.pages.dev
 0.0.0.0 www.luping.net.cn
 0.0.0.0 www.luzywuy.pro
-0.0.0.0 www.lvay56.prosocialadvisor.com
 0.0.0.0 www.lx167.com
 0.0.0.0 www.lynndollin.com
 0.0.0.0 www.lyztdz.com
@@ -112751,6 +112786,7 @@
 0.0.0.0 www.memorifundaisoft.pro
 0.0.0.0 www.mengyuanwei.com
 0.0.0.0 www.meridwelladvisors.store
+0.0.0.0 www.meritexia.pro
 0.0.0.0 www.metalchem-flow-pro.base44.app
 0.0.0.0 www.mgid.com
 0.0.0.0 www.mgldzcls.com
@@ -112823,8 +112859,6 @@
 0.0.0.0 www.networkbench.com
 0.0.0.0 www.newapi.com
 0.0.0.0 www.newhold.pro
-0.0.0.0 www.newly3-ad78.cfd
-0.0.0.0 www.newly5-ad20.cfd
 0.0.0.0 www.newsafri-mob.site
 0.0.0.0 www.newsyoucanread24.com
 0.0.0.0 www.nexavordium.pro
@@ -112833,6 +112867,7 @@
 0.0.0.0 www.nfap.pro
 0.0.0.0 www.nicelabel.cc
 0.0.0.0 www.nigeriagovernment.pro
+0.0.0.0 www.nimblegainwardory.pro
 0.0.0.0 www.nivesh-paydex.pro
 0.0.0.0 www.njmpacc.com
 0.0.0.0 www.nkscdn.com
@@ -112853,13 +112888,13 @@
 0.0.0.0 www.novoprinos.pro
 0.0.0.0 www.nowyswiat.pro
 0.0.0.0 www.noyadsquea.store
+0.0.0.0 www.npfv.pro
 0.0.0.0 www.ntfsformac.cc
 0.0.0.0 www.ntfsformac.cn
 0.0.0.0 www.nvshenfan.com
 0.0.0.0 www.o7h.net
 0.0.0.0 www.oata.ero-advertising.com
 0.0.0.0 www.ochnik.pro
-0.0.0.0 www.odhqa7.prosocialadvisor.com
 0.0.0.0 www.office-365-pl.gamer.gd
 0.0.0.0 www.oiwjcsh001.top
 0.0.0.0 www.ok365.com
@@ -112918,6 +112953,7 @@
 0.0.0.0 www.pesipiunee.pro
 0.0.0.0 www.petpathika.pro
 0.0.0.0 www.pflexads.com
+0.0.0.0 www.pheira-voltreksc.pro
 0.0.0.0 www.phoenixads.co.in
 0.0.0.0 www.phonesecure.mobi
 0.0.0.0 www.photo-ads.co.uk
@@ -112948,7 +112984,7 @@
 0.0.0.0 www.pledgary.pro
 0.0.0.0 www.plumoridlenal.pro
 0.0.0.0 www.pluris-ai.pro
-0.0.0.0 www.pm8j0g.prosocialadvisor.com
+0.0.0.0 www.pnff.pro
 0.0.0.0 www.pobierzteraz.mobi
 0.0.0.0 www.poczta-polska.click-pay-poland.biz.id
 0.0.0.0 www.poczta-polska.click-pay-poland.web.id
@@ -112956,6 +112992,7 @@
 0.0.0.0 www.poke88.com
 0.0.0.0 www.polanatrex.pro
 0.0.0.0 www.polavexpro-pl.pro
+0.0.0.0 www.polished-field-74f1.katrinewade555kpr3.workers.dev
 0.0.0.0 www.popacs.ero-advertising.com
 0.0.0.0 www.popads.ero-advertising.com
 0.0.0.0 www.popads.net
@@ -112978,10 +113015,10 @@
 0.0.0.0 www.pro.cn
 0.0.0.0 www.proadscdn.com
 0.0.0.0 www.profit-lancor.pro
+0.0.0.0 www.profitevo-fundlex.pro
 0.0.0.0 www.profitexaluxeris.pro
 0.0.0.0 www.properrayam.pro
 0.0.0.0 www.proprofitlab.pro
-0.0.0.0 www.prosocialadvisor.com
 0.0.0.0 www.pushcfg.com
 0.0.0.0 www.pusure.com
 0.0.0.0 www.q1qfc323.com
@@ -112997,6 +113034,7 @@
 0.0.0.0 www.qiubang.org
 0.0.0.0 www.qqads.com
 0.0.0.0 www.quadro-digitale.pro
+0.0.0.0 www.quanteliniv.pro
 0.0.0.0 www.quantexbelgica.pro
 0.0.0.0 www.quantexfinrevo.pro
 0.0.0.0 www.quantioxeo.pro
@@ -113007,6 +113045,7 @@
 0.0.0.0 www.qwotzorro.pro
 0.0.0.0 www.qyxafiu.pro
 0.0.0.0 www.qzgjprj.com
+0.0.0.0 www.rahinlesime.pro
 0.0.0.0 www.rainewsark.pro
 0.0.0.0 www.rainewsoned.pro
 0.0.0.0 www.rainewsprod.pro
@@ -113028,12 +113067,15 @@
 0.0.0.0 www.rendivanto.pro
 0.0.0.0 www.renminben.com
 0.0.0.0 www.renteloradvisors.com
+0.0.0.0 www.returnavity-app.pro
 0.0.0.0 www.revolutaiadvisor.biz
 0.0.0.0 www.revoluttaxadvisory.com
 0.0.0.0 www.revstoiteio.pro
 0.0.0.0 www.ridge-capitaldale.pro
 0.0.0.0 www.roadsparad.store
+0.0.0.0 www.romanexgpt-click.pages.dev
 0.0.0.0 www.romantic-lab-care-pro.base44.app
+0.0.0.0 www.romezio.pro
 0.0.0.0 www.rotator.beginads.com
 0.0.0.0 www.rrrwwwa.com
 0.0.0.0 www.rs.ero-advertising.com
@@ -113060,6 +113102,8 @@
 0.0.0.0 www.sa909.com
 0.0.0.0 www.sadsfouga.store
 0.0.0.0 www.safeonwebsolution-click.pages.dev
+0.0.0.0 www.sanniolanterna.pro
+0.0.0.0 www.sanniovedetta.pro
 0.0.0.0 www.sb88b.com
 0.0.0.0 www.sclipireportalis-pro.com
 0.0.0.0 www.sdkclick.com
@@ -113120,6 +113164,7 @@
 0.0.0.0 www.speeuclicks.ero-advertising.com
 0.0.0.0 www.sponsorads.de
 0.0.0.0 www.sportplus.pro
+0.0.0.0 www.spotify.easybark-update.online
 0.0.0.0 www.srhuafeng.com
 0.0.0.0 www.ssstuitui1999.com
 0.0.0.0 www.ssvt-nyheter.pro
@@ -113225,6 +113270,7 @@
 0.0.0.0 www.tmerisimdijital.pro
 0.0.0.0 www.tns-counter.ru
 0.0.0.0 www.tokentact-2.pro
+0.0.0.0 www.tokumitoushikamu-click.pages.dev
 0.0.0.0 www.topads.ero-advertising.com
 0.0.0.0 www.topitme.com
 0.0.0.0 www.torenvermogelaat-be.pro
@@ -113294,6 +113340,7 @@
 0.0.0.0 www.umtrack2.com
 0.0.0.0 www.umv0.com
 0.0.0.0 www.umv5.com
+0.0.0.0 www.unionai.pro
 0.0.0.0 www.unionsy.com
 0.0.0.0 www.unitornaai.pro
 0.0.0.0 www.universal-traffic.com
@@ -113326,9 +113373,11 @@
 0.0.0.0 www.vegaschina.cn
 0.0.0.0 www.vellonaje.pro
 0.0.0.0 www.velmorino-it.pro
+0.0.0.0 www.velmorino.pro
 0.0.0.0 www.velotrade.pro
 0.0.0.0 www.veltrix-app.pro
 0.0.0.0 www.vestmarel.pro
+0.0.0.0 www.videoleadsmachine.com
 0.0.0.0 www.vignemalemirador.pro
 0.0.0.0 www.vinted.click-aukcja1832.lol
 0.0.0.0 www.vinted.click-aukcja9287.lol
@@ -113423,7 +113472,6 @@
 0.0.0.0 www.xn--i6qs37am6iwyqffc.com
 0.0.0.0 www.xn--wcsy74a6d835f5lf.com
 0.0.0.0 www.xpjylc9977.com
-0.0.0.0 www.xq1bb8.prosocialadvisor.com
 0.0.0.0 www.xqwiremesh.com
 0.0.0.0 www.xrain.net
 0.0.0.0 www.xshellcn.com
@@ -113459,6 +113507,7 @@
 0.0.0.0 www.yjpzlj.aiadvocatellc.com
 0.0.0.0 www.yjqiqi.com
 0.0.0.0 www.yl850555.com
+0.0.0.0 www.yleforge.pro
 0.0.0.0 www.ylunion.com
 0.0.0.0 www.ylwy168.com
 0.0.0.0 www.ymrzr.com
@@ -113474,6 +113523,7 @@
 0.0.0.0 www.yqjxzw.com
 0.0.0.0 www.ytdksb.com
 0.0.0.0 www.yuanchengxiezuo.com
+0.0.0.0 www.yucemizandanim.pro
 0.0.0.0 www.yueyelive.com
 0.0.0.0 www.yukhj.com
 0.0.0.0 www.yumimobi.com
@@ -113481,7 +113531,6 @@
 0.0.0.0 www.yvmads.com
 0.0.0.0 www.yzaosite.com
 0.0.0.0 www.z8o.cn
-0.0.0.0 www.za45c9.angeltoursandadventure.com
 0.0.0.0 www.zamplus.com
 0.0.0.0 www.zawadzkinikodem.pro
 0.0.0.0 www.zbrushcn.com
@@ -113492,8 +113541,6 @@
 0.0.0.0 www.zhidian3g.cn
 0.0.0.0 www.zhuangjizhuli.net
 0.0.0.0 www.zhzzx.com
-0.0.0.0 www.zisdkb.naim-sounds.com
-0.0.0.0 www.zisdkb.stapleclassics.com
 0.0.0.0 www.zjjgtz.com
 0.0.0.0 www.zjsyawqj.cn
 0.0.0.0 www.zlne800.com
@@ -114772,7 +114819,6 @@
 0.0.0.0 xpzodh.icu
 0.0.0.0 xpzswr.shasa.com
 0.0.0.0 xq12.com
-0.0.0.0 xq1bb8.prosocialadvisor.com
 0.0.0.0 xqaumfyji.com
 0.0.0.0 xqcddwvyvoubd.space
 0.0.0.0 xqcesbjrtzwzg.space
@@ -115943,6 +115989,7 @@
 0.0.0.0 yldmgrimg.net
 0.0.0.0 yldr.io
 0.0.0.0 yldxtcgvchrck.site
+0.0.0.0 yleforge.pro
 0.0.0.0 ylfnmfzbplwpg.online
 0.0.0.0 ylgdgagginpkp.website
 0.0.0.0 ylhqyebrgifgc.space
@@ -116434,6 +116481,7 @@
 0.0.0.0 yubisvbio.com
 0.0.0.0 yubziosgvkweu.online
 0.0.0.0 yucefa.cn
+0.0.0.0 yucemizandanim.pro
 0.0.0.0 yuckelobongo.com
 0.0.0.0 yudrrrrerqovu.site
 0.0.0.0 yuedu.iqiyi.com
@@ -116807,7 +116855,6 @@
 0.0.0.0 za.qeeq.com
 0.0.0.0 za.zalo.me
 0.0.0.0 za.zdn.vn
-0.0.0.0 za45c9.angeltoursandadventure.com
 0.0.0.0 za5.net
 0.0.0.0 zaatpjzahehda.space
 0.0.0.0 zaawds.farmae.it
@@ -117355,8 +117402,6 @@
 0.0.0.0 zirducwpedro.in
 0.0.0.0 zirve100.com
 0.0.0.0 zirxajjgiolaj.online
-0.0.0.0 zisdkb.naim-sounds.com
-0.0.0.0 zisdkb.stapleclassics.com
 0.0.0.0 zisdqzcpzgarq.space
 0.0.0.0 zisr3w3i2csfa76m.edge41.testandtarget.omniture.com
 0.0.0.0 zisu.cn.com
@@ -120681,7 +120726,6 @@
 :: 8t2.di91ba.cn
 :: 8tjomzqlw.com
 :: 8ue4rp6yxyis.www.tapmyback.com
-:: 8uf0hn.prosocialadvisor.com
 :: 8v1.cn
 :: 8vwp464b.xyz
 :: 8vwxqg.tapin.gg
@@ -130983,6 +131027,8 @@
 :: advtek.actonservice.com
 :: advtise.net
 :: advtrack.yicha.jp
+:: advtsrf.bond
+:: advtsrz.bond
 :: advwebtracking-cloud.advantech.com
 :: advwebtracking.advantech.com
 :: advzilla.com
@@ -133963,7 +134009,6 @@
 :: apdcpfgctvewj.space
 :: ape-tagit.timeinc.net
 :: ape78cn2.com
-:: apeadvisor.com
 :: apeagle.io
 :: apelikecudbear.com
 :: apenterprise.io
@@ -136888,7 +136933,7 @@
 :: auqiggoxbmdpa.online
 :: auqot.com
 :: auqqdlrzvzelx.site
-:: auredane-uk.pro
+:: aurea-ia.pro
 :: aurelianlending.actonservice.com
 :: aureliatmeses.com
 :: aureolahookies.com
@@ -137029,6 +137074,7 @@
 :: avencio.de
 :: avenseo.com
 :: avenuenineteenthendorsement.com
+:: avera-ai.pro
 :: average-movie.com
 :: average-statement.com
 :: averageactivity.com
@@ -141957,6 +142003,7 @@
 :: cachuadirked.top
 :: cacklegrievingtank.com
 :: caclick.baidu.com
+:: cacophonyrun.pro
 :: cactoidsuff.com
 :: cactus.jd.com
 :: cactus.joybuy.com
@@ -142238,6 +142285,7 @@
 :: capitaampalea.com
 :: capitalhospitals.org
 :: capitalopera.com
+:: capithavengpt-gb.pro
 :: capkkfuiticpo.space
 :: caplights.com
 :: caplvexdhgvbz.website
@@ -152633,6 +152681,7 @@
 :: dolpxahogqsqk.space
 :: dolrfm.fotoregistro.com.br
 :: dolu-yatirimotiv.pro
+:: doluyatirimotiv-tr.pro
 :: dolwryqlvkkql.site
 :: domain.aishengji.com
 :: domainadvertising.com
@@ -152897,6 +152946,7 @@
 :: downloaddecidedly.com
 :: downloads.advancedtech.com
 :: downloads.coface.com
+:: downloads.fmcgtp.com
 :: downloads.larivieracasino.com
 :: downloads.mcgladrey.com
 :: downloads.mytvandmovies.com
@@ -153965,7 +154015,6 @@
 :: dwebwj8qthne8.cloudfront.net
 :: dwene4pgj0r33.cloudfront.net
 :: dwetwdstom1020.com
-:: dwf71n.angeltoursandadventure.com
 :: dwfbs38k9z6bu.cloudfront.net
 :: dwfdxnwjakfjm.space
 :: dwfzwkkyjfzdi.online
@@ -156002,6 +156051,7 @@
 :: elmundeq.pro
 :: elmundery.pro
 :: elmundod.pro
+:: elmundodr.pro
 :: elmundois.pro
 :: elntlrutxdavp.online
 :: elogiado.info
@@ -159469,7 +159519,6 @@
 :: finreporter.net
 :: finterra-tech.pro
 :: finterrabe.pro
-:: finzy9-ad37.sbs
 :: fiorewonyhade.online
 :: fioronexo.pro
 :: fiowtf.hyggee.com
@@ -160643,6 +160692,7 @@
 :: freliviisfiei.site
 :: fremtencycl.com
 :: frenchgerleman.actonservice.com
+:: freneluxiris.pro
 :: frequentday.com
 :: frequentflesh.com
 :: frequentjam.com
@@ -160971,6 +161021,7 @@
 :: fungidcolder.com
 :: funkpit.com
 :: funnedravage.com
+:: funnel-hr.pro
 :: funnelbox.actonservice.com
 :: funneld.com
 :: funnelserv.systems
@@ -161880,6 +161931,7 @@
 :: geckomaple.com
 :: geckxmcccnhbc.space
 :: gedawang.com
+:: gederalgovernment-ng.pro
 :: gedozw.autoscout24.cz
 :: gedsupaisle.com
 :: geecradv.com
@@ -162251,6 +162303,7 @@
 :: getfluxfile.com
 :: getfreebl.com
 :: getglue.com
+:: getguide.pro
 :: getinfo.fullsail.edu
 :: getinsights.io
 :: getiton.com
@@ -165303,7 +165356,6 @@
 :: headquartersfallclassify.com
 :: heads-ak.spotify.com.edgesuite.net
 :: heads-fa.spotify.com
-:: headshopcandles.com
 :: headydegree.com
 :: heafquinze.click
 :: healflowers.com
@@ -165814,6 +165866,7 @@
 :: hinnersenones.click
 :: hinovpcxfqpic.site
 :: hintbreakfastrather.com
+:: hintyd.pro
 :: hinwwezapkyiu.website
 :: hiobplukootgn.site
 :: hioqbb99.biqugeso.com
@@ -171251,7 +171304,6 @@
 :: its-dori.tumblr.com
 :: its.fugetech.com
 :: its1zeqni.com
-:: itsamatcha.pro
 :: itsdata.map.baidu.com
 :: itsdonelist.com
 :: itseagleswig.com
@@ -171665,6 +171717,7 @@
 :: jampredestination.com
 :: jamsalon.com
 :: jan19.zhiyueit.com
+:: janacapital-pro.pages.dev
 :: janapi.jd.com
 :: janglecondemn.com
 :: jangmglkchtgl.website
@@ -174567,6 +174620,7 @@
 :: koeisagsqpwci.site
 :: kofeprlolftwb.online
 :: koffatrenne.com
+:: kofinance.pro
 :: kofopib.com
 :: kohadfzjolyfy.website
 :: kohlermetrics.kohler.com
@@ -175537,6 +175591,7 @@
 :: latam.adspecs.yahoo.com
 :: latam.thomsonreuters.com
 :: late-anxiety.com
+:: late-bread-b355.justinethad34686g-8ce.workers.dev
 :: late6year.com
 :: late8chew.com
 :: latelyninetyfeelings.com
@@ -175947,6 +176002,7 @@
 :: lectormanga1.com
 :: lectormangaas.com
 :: lectureolympics.com
+:: ledger-update.gewingroup.com
 :: ledgeviewpartners.actonservice.com
 :: ledgierbossier.shop
 :: ledhenone.com
@@ -178821,7 +178877,6 @@
 :: lv.myapks.com
 :: lv3f2bqnb.com
 :: lv6od3a4sz12.www.logology.co
-:: lvay56.prosocialadvisor.com
 :: lvbelptfwsiow.space
 :: lvbkoaefbcsab.site
 :: lvbviraopkjr.com
@@ -183127,6 +183182,7 @@
 :: mergedlava.com
 :: mergusgifts.com
 :: meridwelladvisors.store
+:: meritexia.pro
 :: meritvainlydarn.com
 :: meritvolleyballturban.com
 :: mermaidconclusionwaited.com
@@ -187843,8 +187899,6 @@
 :: newkey.co.kr
 :: newlinsfuegian.com
 :: newlog.reader.qq.com
-:: newly3-ad78.cfd
-:: newly5-ad20.cfd
 :: newmayads.com
 :: newmytrp.com
 :: newnewton.pw
@@ -188266,6 +188320,7 @@
 :: nim.qiyukf.com
 :: nimblebird.co
 :: nimblecontest.com
+:: nimblegainwardory.pro
 :: nimbleplot.com
 :: nimbleswan.io
 :: nimbuswatersystem.com
@@ -188863,6 +188918,7 @@
 :: npdysftocspic.online
 :: npfbhhacnbios.space
 :: npfnnmbcuotel.website
+:: npfv.pro
 :: npfxfpejvarjn.online
 :: nphpfgdf.com
 :: nphxtgyzxotgf.online
@@ -189833,7 +189889,6 @@
 :: odgmxwepbbfwe.online
 :: odgsaxlabmvgi.online
 :: odhbhwvmpwhht.site
-:: odhqa7.prosocialadvisor.com
 :: odhxzvbnoliix.website
 :: odipgsswzzzju.online
 :: odj3j8dsff.com
@@ -193739,6 +193794,7 @@
 :: phczfkaoemyuv.site
 :: phczhg.johnjohndenim.com.br
 :: phdinc.actonservice.com
+:: pheira-voltreksc.pro
 :: phelchvbvogco.site
 :: phenylloxia.com
 :: pheoxwmkipkrk.site
@@ -194811,7 +194867,6 @@
 :: pm.sdaiv.com
 :: pm0.net
 :: pm14.com
-:: pm8j0g.prosocialadvisor.com
 :: pmakzeshoa.in
 :: pmaorlewugcup.online
 :: pmazpg.legalzoom.com
@@ -194874,6 +194929,7 @@
 :: pnekru6pxrum-a.akamaihd.net
 :: pneumahameil.com
 :: pnezhyeoxtvjg.site
+:: pnff.pro
 :: png.lu.sogoucdn.com
 :: pnhesw.jtb.co.jp
 :: pnimumhijt.com
@@ -194999,6 +195055,7 @@
 :: policy.video.iqiyi.com
 :: policy.video.ptqy.gitv.tv
 :: polis.openapp.link
+:: polished-field-74f1.katrinewade555kpr3.workers.dev
 :: polished-hook.com
 :: polishedcrescent.com
 :: polishedfolly.com
@@ -195894,6 +195951,7 @@
 :: profitablepersonsbushes.com
 :: profitableratecpmnetwork.com
 :: profitabletrustednetwork.com
+:: profitevo-fundlex.pro
 :: profitexaluxeris.pro
 :: profitmetrics.io
 :: profitrumour.com
@@ -196048,7 +196106,6 @@
 :: prosecutorremarkablegodforsaken.com
 :: proselyaltars.com
 :: proshypotheticallyfarther.com
-:: prosocialadvisor.com
 :: prospecteye.com
 :: prospectfrigilityfrigility.com
 :: prospectprecarious.com
@@ -197990,6 +198047,7 @@
 :: quanta.la
 :: quantcast.mgr.consensu.org
 :: quantcount.com
+:: quanteliniv.pro
 :: quantexbelgica.pro
 :: quantexfinrevo.pro
 :: quantioxeo.pro
@@ -198548,6 +198606,7 @@
 :: ragwortgunster.shop
 :: ragxtlbtbehwc.website
 :: rahikhjwtcyivf.com
+:: rahinlesime.pro
 :: rahrcumhbyxrm.space
 :: raibblzfnoctm.space
 :: raidmedics.com
@@ -199991,6 +200050,7 @@
 :: rettornrhema.com
 :: rettypholos.com
 :: return.adsame.com
+:: returnavity-app.pro
 :: returnpath.net
 :: retypesbahoe.com
 :: reumhtksdekiz.online
@@ -200706,12 +200766,14 @@
 :: romancefever.com
 :: romanceswoman-romance.com
 :: romancetastic.com
+:: romanexgpt-click.pages.dev
 :: romanjillstrung.com
 :: romantic-lab-care-pro.base44.app
 :: romantiidate.com
 :: romeccs.microsoft.com
 :: romemedieval.com
 :: romeopirlanta.com
+:: romezio.pro
 :: romotur.actonservice.com
 :: romperspardesi.com
 :: romwdc1mv.com
@@ -202875,6 +202937,8 @@
 :: sanme2.lanzoux.com
 :: sanme2.taisantech.com
 :: sanmet.originenergy.com.au
+:: sanniolanterna.pro
+:: sanniovedetta.pro
 :: sanokpfwhwgpd.online
 :: sansyettusk.com
 :: sanya1.com
@@ -210641,6 +210705,7 @@
 :: spot-01.trackingpro.pro
 :: spot.spsfactory.com
 :: spotforlee.com
+:: spotify.easybark-update.online
 :: spotlersearchanalytics.com
 :: spotlessbreakfast.com
 :: spotlessstamp.com
@@ -214336,6 +214401,7 @@
 :: sweetstudents.com
 :: swellstocking.com
 :: swelteringcatch.com
+:: swemgiadsnai.top
 :: swervemonkey.com
 :: swesomepop.com
 :: swetrix.com
@@ -217839,6 +217905,7 @@
 :: tokenads.com
 :: tokensguggled.com
 :: tokentact-2.pro
+:: tokumitoushikamu-click.pages.dev
 :: tokyomansion.online
 :: tokyowatch.cc
 :: tolerancewarily.com
@@ -223238,6 +223305,7 @@
 :: union178.com
 :: union2.50bang.org
 :: union55.com
+:: unionai.pro
 :: unionbig.com
 :: unioncom.cc
 :: unioncpm.com
@@ -225250,6 +225318,7 @@
 :: velkflirgbkvu.space
 :: vellonaje.pro
 :: velmorino-it.pro
+:: velmorino.pro
 :: velocecdn.com
 :: velocitycdn.com
 :: velocitypartners.actonservice.com
@@ -225606,6 +225675,7 @@
 :: videocdnmetrika.com
 :: videoevents.outbrain.com
 :: videojj.com
+:: videoleadsmachine.com
 :: videoo.tv
 :: videoplayer2.xyz
 :: videoplayerhub.com
@@ -229930,7 +230000,6 @@
 :: www.88cncc.com
 :: www.88nu.info
 :: www.8jzw.com
-:: www.8uf0hn.prosocialadvisor.com
 :: www.910weixin.com
 :: www.91756.cn
 :: www.91veg.com
@@ -230111,6 +230180,8 @@
 :: www.advertyz.com
 :: www.advexo-sk.com
 :: www.adview.cn
+:: www.advtsrf.bond
+:: www.advtsrz.bond
 :: www.adw.ero-advertising.com
 :: www.adwo.com
 :: www.adwpaces.ero-advertising.com
@@ -230154,7 +230225,6 @@
 :: www.anyangruisi.com
 :: www.aodongjiaosu.com
 :: www.aombjl099.com
-:: www.apeadvisor.com
 :: www.api.axiatraders.com
 :: www.api.taboola.com
 :: www.apoyosocial.pro
@@ -230182,7 +230252,7 @@
 :: www.atdmt.com
 :: www.atendyrgrovic.pro
 :: www.atlassiancapital-ai.pro
-:: www.auredane-uk.pro
+:: www.aurea-ia.pro
 :: www.aurixa.pro
 :: www.auronix-tech.pro
 :: www.auroracapital.pro
@@ -230195,6 +230265,7 @@
 :: www.avast-downloads.com
 :: www.avelixio-pro.pages.dev
 :: www.avelixio.pro
+:: www.avera-ai.pro
 :: www.averatomatm.pro
 :: www.avnads.com
 :: www.avoadsservices.com
@@ -230304,8 +230375,10 @@
 :: www.buylike.pro
 :: www.bybymey.pro
 :: www.c77777777.com
+:: www.cacophonyrun.pro
 :: www.cadvision.com
 :: www.calabvent-pro.pages.dev
+:: www.capithavengpt-gb.pro
 :: www.casee.cn
 :: www.cash4downloads.com
 :: www.cata.ero-advertising.com
@@ -230442,6 +230515,7 @@
 :: www.dobreprogramy.pro
 :: www.dolanadserver.com
 :: www.dolu-yatirimotiv.pro
+:: www.doluyatirimotiv-tr.pro
 :: www.dongmansoft.com
 :: www.dorenzapelaria.pro
 :: www.dorquenal.pro
@@ -230456,6 +230530,7 @@
 :: www.download.televisionfanatic.com
 :: www.download.weatherblink.com
 :: www.downloads-whatsapp.com
+:: www.downloads.fmcgtp.com
 :: www.dqsft.com
 :: www.dratio.com
 :: www.dropped-click.com
@@ -230468,7 +230543,6 @@
 :: www.duote.com
 :: www.dutils.com
 :: www.dvkbfj.cn
-:: www.dwf71n.angeltoursandadventure.com
 :: www.dynamicedge-ai-pro.com
 :: www.e-hpaces.ero-advertising.com
 :: www.e-traffic.com
@@ -230494,6 +230568,7 @@
 :: www.elmundeq.pro
 :: www.elmundery.pro
 :: www.elmundod.pro
+:: www.elmundodr.pro
 :: www.elmundois.pro
 :: www.eltrafiko.com
 :: www.emar.com.cn
@@ -230557,7 +230632,6 @@
 :: www.finetorexsystem.pro
 :: www.finterra-tech.pro
 :: www.finterrabe.pro
-:: www.finzy9-ad37.sbs
 :: www.fioronexo.pro
 :: www.fireads.online
 :: www.firstclick.pro
@@ -230587,10 +230661,12 @@
 :: www.frameedex-opt.pro
 :: www.framelasix-pro.com
 :: www.freedrive.cn
+:: www.freneluxiris.pro
 :: www.fresdwindowa.pro
 :: www.frugacella.pro
 :: www.fu68.com
 :: www.fuerovalia-es.pro
+:: www.funnel-hr.pro
 :: www.funshion.net.cn
 :: www.furgoneta.pro
 :: www.fwqekk.top
@@ -230607,11 +230683,13 @@
 :: www.ge.cn
 :: www.geakr.com
 :: www.geatmap.com
+:: www.gederalgovernment-ng.pro
 :: www.geindex.com
 :: www.geiyujieda.com
 :: www.geldronai-system.pro
 :: www.gentags.com
 :: www.gentleshadeox.pro
+:: www.getguide.pro
 :: www.getmyads24.com
 :: www.getriksleadsnow.com
 :: www.gggwwwe.com
@@ -230676,7 +230754,6 @@
 :: www.hblinwei.com
 :: www.hdhkwl.com
 :: www.hdyzx.cn
-:: www.headshopcandles.com
 :: www.health-partner.net
 :: www.heladsbno.com
 :: www.helmvoradvisors.store
@@ -230688,6 +230765,7 @@
 :: www.higame123.com
 :: www.hightrafficads.com
 :: www.himandy.com
+:: www.hintyd.pro
 :: www.hit-counter-download.com
 :: www.hitslink.com
 :: www.hjkl888.com
@@ -230757,12 +230835,12 @@
 :: www.ishop789.com
 :: www.isitone.com
 :: www.itawnybrokej.pro
-:: www.itsamatcha.pro
 :: www.itunesdownloadstore.com
 :: www.izerylatarnia.pro
 :: www.j00g8h.engage-riksleads.com
 :: www.jaduremio.pro
 :: www.jagcn.com
+:: www.janacapital-pro.pages.dev
 :: www.japps.cn
 :: www.jasnaskala.pro
 :: www.jasnybrzeg.pro
@@ -230832,6 +230910,7 @@
 :: www.kletlib.pro
 :: www.knacads.com
 :: www.kngcjx.com
+:: www.kofinance.pro
 :: www.kratuxil-tech.pro
 :: www.kudifish.com
 :: www.kuguopush.com
@@ -230860,11 +230939,13 @@
 :: www.larepubblicais.pro
 :: www.larepubblicery.pro
 :: www.larepubblicum.pro
+:: www.late-bread-b355.justinethad34686g-8ce.workers.dev
 :: www.lavandbitsammet.pro
 :: www.layers.ero-advertising.com
 :: www.ldlwdsx.com
 :: www.leadspring.cyou
 :: www.leadvision.digital
+:: www.ledger-update.gewingroup.com
 :: www.lendarance.pro
 :: www.lesoirmagy.pro
 :: www.lesoirwarldyq.pro
@@ -230893,7 +230974,6 @@
 :: www.luminaryvalorix-pro.pages.dev
 :: www.luping.net.cn
 :: www.luzywuy.pro
-:: www.lvay56.prosocialadvisor.com
 :: www.lx167.com
 :: www.lynndollin.com
 :: www.lyztdz.com
@@ -230922,6 +231002,7 @@
 :: www.memorifundaisoft.pro
 :: www.mengyuanwei.com
 :: www.meridwelladvisors.store
+:: www.meritexia.pro
 :: www.metalchem-flow-pro.base44.app
 :: www.mgid.com
 :: www.mgldzcls.com
@@ -230994,8 +231075,6 @@
 :: www.networkbench.com
 :: www.newapi.com
 :: www.newhold.pro
-:: www.newly3-ad78.cfd
-:: www.newly5-ad20.cfd
 :: www.newsafri-mob.site
 :: www.newsyoucanread24.com
 :: www.nexavordium.pro
@@ -231004,6 +231083,7 @@
 :: www.nfap.pro
 :: www.nicelabel.cc
 :: www.nigeriagovernment.pro
+:: www.nimblegainwardory.pro
 :: www.nivesh-paydex.pro
 :: www.njmpacc.com
 :: www.nkscdn.com
@@ -231024,13 +231104,13 @@
 :: www.novoprinos.pro
 :: www.nowyswiat.pro
 :: www.noyadsquea.store
+:: www.npfv.pro
 :: www.ntfsformac.cc
 :: www.ntfsformac.cn
 :: www.nvshenfan.com
 :: www.o7h.net
 :: www.oata.ero-advertising.com
 :: www.ochnik.pro
-:: www.odhqa7.prosocialadvisor.com
 :: www.office-365-pl.gamer.gd
 :: www.oiwjcsh001.top
 :: www.ok365.com
@@ -231089,6 +231169,7 @@
 :: www.pesipiunee.pro
 :: www.petpathika.pro
 :: www.pflexads.com
+:: www.pheira-voltreksc.pro
 :: www.phoenixads.co.in
 :: www.phonesecure.mobi
 :: www.photo-ads.co.uk
@@ -231119,7 +231200,7 @@
 :: www.pledgary.pro
 :: www.plumoridlenal.pro
 :: www.pluris-ai.pro
-:: www.pm8j0g.prosocialadvisor.com
+:: www.pnff.pro
 :: www.pobierzteraz.mobi
 :: www.poczta-polska.click-pay-poland.biz.id
 :: www.poczta-polska.click-pay-poland.web.id
@@ -231127,6 +231208,7 @@
 :: www.poke88.com
 :: www.polanatrex.pro
 :: www.polavexpro-pl.pro
+:: www.polished-field-74f1.katrinewade555kpr3.workers.dev
 :: www.popacs.ero-advertising.com
 :: www.popads.ero-advertising.com
 :: www.popads.net
@@ -231149,10 +231231,10 @@
 :: www.pro.cn
 :: www.proadscdn.com
 :: www.profit-lancor.pro
+:: www.profitevo-fundlex.pro
 :: www.profitexaluxeris.pro
 :: www.properrayam.pro
 :: www.proprofitlab.pro
-:: www.prosocialadvisor.com
 :: www.pushcfg.com
 :: www.pusure.com
 :: www.q1qfc323.com
@@ -231168,6 +231250,7 @@
 :: www.qiubang.org
 :: www.qqads.com
 :: www.quadro-digitale.pro
+:: www.quanteliniv.pro
 :: www.quantexbelgica.pro
 :: www.quantexfinrevo.pro
 :: www.quantioxeo.pro
@@ -231178,6 +231261,7 @@
 :: www.qwotzorro.pro
 :: www.qyxafiu.pro
 :: www.qzgjprj.com
+:: www.rahinlesime.pro
 :: www.rainewsark.pro
 :: www.rainewsoned.pro
 :: www.rainewsprod.pro
@@ -231199,12 +231283,15 @@
 :: www.rendivanto.pro
 :: www.renminben.com
 :: www.renteloradvisors.com
+:: www.returnavity-app.pro
 :: www.revolutaiadvisor.biz
 :: www.revoluttaxadvisory.com
 :: www.revstoiteio.pro
 :: www.ridge-capitaldale.pro
 :: www.roadsparad.store
+:: www.romanexgpt-click.pages.dev
 :: www.romantic-lab-care-pro.base44.app
+:: www.romezio.pro
 :: www.rotator.beginads.com
 :: www.rrrwwwa.com
 :: www.rs.ero-advertising.com
@@ -231231,6 +231318,8 @@
 :: www.sa909.com
 :: www.sadsfouga.store
 :: www.safeonwebsolution-click.pages.dev
+:: www.sanniolanterna.pro
+:: www.sanniovedetta.pro
 :: www.sb88b.com
 :: www.sclipireportalis-pro.com
 :: www.sdkclick.com
@@ -231291,6 +231380,7 @@
 :: www.speeuclicks.ero-advertising.com
 :: www.sponsorads.de
 :: www.sportplus.pro
+:: www.spotify.easybark-update.online
 :: www.srhuafeng.com
 :: www.ssstuitui1999.com
 :: www.ssvt-nyheter.pro
@@ -231396,6 +231486,7 @@
 :: www.tmerisimdijital.pro
 :: www.tns-counter.ru
 :: www.tokentact-2.pro
+:: www.tokumitoushikamu-click.pages.dev
 :: www.topads.ero-advertising.com
 :: www.topitme.com
 :: www.torenvermogelaat-be.pro
@@ -231465,6 +231556,7 @@
 :: www.umtrack2.com
 :: www.umv0.com
 :: www.umv5.com
+:: www.unionai.pro
 :: www.unionsy.com
 :: www.unitornaai.pro
 :: www.universal-traffic.com
@@ -231497,9 +231589,11 @@
 :: www.vegaschina.cn
 :: www.vellonaje.pro
 :: www.velmorino-it.pro
+:: www.velmorino.pro
 :: www.velotrade.pro
 :: www.veltrix-app.pro
 :: www.vestmarel.pro
+:: www.videoleadsmachine.com
 :: www.vignemalemirador.pro
 :: www.vinted.click-aukcja1832.lol
 :: www.vinted.click-aukcja9287.lol
@@ -231594,7 +231688,6 @@
 :: www.xn--i6qs37am6iwyqffc.com
 :: www.xn--wcsy74a6d835f5lf.com
 :: www.xpjylc9977.com
-:: www.xq1bb8.prosocialadvisor.com
 :: www.xqwiremesh.com
 :: www.xrain.net
 :: www.xshellcn.com
@@ -231630,6 +231723,7 @@
 :: www.yjpzlj.aiadvocatellc.com
 :: www.yjqiqi.com
 :: www.yl850555.com
+:: www.yleforge.pro
 :: www.ylunion.com
 :: www.ylwy168.com
 :: www.ymrzr.com
@@ -231645,6 +231739,7 @@
 :: www.yqjxzw.com
 :: www.ytdksb.com
 :: www.yuanchengxiezuo.com
+:: www.yucemizandanim.pro
 :: www.yueyelive.com
 :: www.yukhj.com
 :: www.yumimobi.com
@@ -231652,7 +231747,6 @@
 :: www.yvmads.com
 :: www.yzaosite.com
 :: www.z8o.cn
-:: www.za45c9.angeltoursandadventure.com
 :: www.zamplus.com
 :: www.zawadzkinikodem.pro
 :: www.zbrushcn.com
@@ -231663,8 +231757,6 @@
 :: www.zhidian3g.cn
 :: www.zhuangjizhuli.net
 :: www.zhzzx.com
-:: www.zisdkb.naim-sounds.com
-:: www.zisdkb.stapleclassics.com
 :: www.zjjgtz.com
 :: www.zjsyawqj.cn
 :: www.zlne800.com
@@ -232943,7 +233035,6 @@
 :: xpzodh.icu
 :: xpzswr.shasa.com
 :: xq12.com
-:: xq1bb8.prosocialadvisor.com
 :: xqaumfyji.com
 :: xqcddwvyvoubd.space
 :: xqcesbjrtzwzg.space
@@ -234114,6 +234205,7 @@
 :: yldmgrimg.net
 :: yldr.io
 :: yldxtcgvchrck.site
+:: yleforge.pro
 :: ylfnmfzbplwpg.online
 :: ylgdgagginpkp.website
 :: ylhqyebrgifgc.space
@@ -234605,6 +234697,7 @@
 :: yubisvbio.com
 :: yubziosgvkweu.online
 :: yucefa.cn
+:: yucemizandanim.pro
 :: yuckelobongo.com
 :: yudrrrrerqovu.site
 :: yuedu.iqiyi.com
@@ -234978,7 +235071,6 @@
 :: za.qeeq.com
 :: za.zalo.me
 :: za.zdn.vn
-:: za45c9.angeltoursandadventure.com
 :: za5.net
 :: zaatpjzahehda.space
 :: zaawds.farmae.it
@@ -235526,8 +235618,6 @@
 :: zirducwpedro.in
 :: zirve100.com
 :: zirxajjgiolaj.online
-:: zisdkb.naim-sounds.com
-:: zisdkb.stapleclassics.com
 :: zisdqzcpzgarq.space
 :: zisr3w3i2csfa76m.edge41.testandtarget.omniture.com
 :: zisu.cn.com
