@@ -2,7 +2,7 @@
 # Description: Combined and deduplicated ad-blocking rules for Clash Meta or Premium.
 # --------------------------------------
 # Total lines: 217091
-# Update time: 2026-12-18 12:52:47 UTC+8
+# Update time: 2026-12-19 12:44:44 UTC+8
 
 payload:
   - '+.0.avmarket.rs'
