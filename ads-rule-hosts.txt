@@ -2,23 +2,24 @@
 # Description: Modified hosts file for system-wide ad blocking & GitHub acceleration.
 # --------------------------------------
 # Total lines: 252497
-# Update time: 2026-12-29 14:45:45 UTC+8
+# Update time: 2026-12-30 13:50:09 UTC+8
 
 # [Custom IPv4 / Localhost]
-104.244.43.229 github.global.ssl.fastly.net
 127.0.0.1 localhost
 13.107.42.16 pipelines.actions.githubusercontent.com
-140.82.112.18 github.community
-140.82.112.25 alive.github.com
-140.82.113.21 collector.github.com
-140.82.113.22 education.github.com
-140.82.113.25 live.github.com
-140.82.114.21 api.individual.githubcopilot.com
+140.82.112.21 collector.github.com
+140.82.112.21 education.github.com
+140.82.113.18 github.community
+140.82.113.22 api.individual.githubcopilot.com
+140.82.113.25 alive.github.com
 140.82.114.22 central.github.com
-16.15.236.30 github-cloud.s3.amazonaws.com
-16.15.252.171 github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.15.254.130 github-production-release-asset-2e65be.s3.amazonaws.com
-185.199.110.105 github.blog
+140.82.114.25 live.github.com
+146.75.45.194 github.global.ssl.fastly.net
+16.15.212.198 github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.236.214 github-com.s3.amazonaws.com
+16.15.246.221 github-production-user-asset-6210df.s3.amazonaws.com
+16.15.246.42 github-production-repository-file-5c1aeb.s3.amazonaws.com
+185.199.109.105 github.blog
 185.199.110.133 avatars.githubusercontent.com
 185.199.110.133 avatars0.githubusercontent.com
 185.199.110.133 avatars1.githubusercontent.com
@@ -38,13 +39,12 @@
 185.199.110.133 user-images.githubusercontent.com
 185.199.110.153 github.io
 185.199.110.153 githubstatus.com
-185.199.110.215 github.githubassets.com
+185.199.111.215 github.githubassets.com
 20.205.243.168 api.github.com
-20.6.7.17 gist.github.com
-52.217.112.170 github-com.s3.amazonaws.com
-54.231.129.98 github-production-user-asset-6210df.s3.amazonaws.com
+20.247.166.64 gist.github.com
+20.247.166.65 codeload.github.com
+52.217.77.128 github-cloud.s3.amazonaws.com
 57.155.223.240 github.com
-57.155.223.241 codeload.github.com
 
 # [Blocklist / 0.0.0.0 & ::]
 0.0.0.0 0.jump.shinyalto.pro
